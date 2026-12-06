@@ -1,3 +1,7 @@
-.principi > *{
+.principi * {
     display: block;
+}
+.principi>ul{
+    padding: 24px 0;
+    border-block: 1px solid blue;/*var(--linea);*/
 }
