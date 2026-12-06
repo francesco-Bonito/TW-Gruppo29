@@ -1,7 +1,45 @@
+.testata {
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    height: 80px;
+    /*
+    occupa proprio lo spazio del padding superiore
+    position: fixed; sgancia l'header dal normale flusso del documento, ancorandolo direttamente alla finestra dello schermo invece che al body. 
+    Di conseguenza, il padding-top: 80px spinge verso il basso solo il contenuto principale (<main>), creando uno spazio vuoto in cima, mentre l'header ignora quel padding.
+    top: 0; left: 0; right: 0; incolla l'header esattamente al bordo superiore dello schermo, facendogli riempire proprio quegli 80 pixel lasciati liberi dal body.
+    z-index: 20; posiziona l'header su un livello visivo superiore rispetto al resto della pagina (che ha livello base 0), garantendo che durante lo scorrimento 
+    il contenuto passi sempre sotto la barra di navigazione e mai sopra.*/
+    display: flex;                  /* 1. Attiva Flexbox sul genitore */
+    align-items: center;            /* 2. Centra in verticale */
+    justify-content: space-between; /* 3. Spinge i figli agli estremi (sx e dx) */
+    gap: 32px;
+    padding: 0 95px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid blue;
+    background-color: rgba(248, 243, 234, 0.90); /* 0.97 è il grado di opacità*/
+}
+.testata *{
+    display: flex;
+    align-items: center;            /* 2. Centra in verticale */
+}
+
+
 .principi * {
     display: block;
 }
 .principi>ul{
-    padding: 24px 0;
-    border-block: 1px solid blue;/*var(--linea);*/
+    padding: 24px 0px;
+    border-top: 1px solid blue;
+    display: grid; 
+    grid-template-columns: 1fr 1fr 1fr;
+    /*
+    display: flex;                  
+    align-items: center;            
+    justify-content: space-between; 
+    padding-right: 60px
+    */
 }
