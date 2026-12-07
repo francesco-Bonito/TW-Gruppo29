@@ -1,5 +1,40 @@
+:root {
+  --scuro: #241914;
+  --tenue: #6e6055;
+  --oro: #b59257;
+  --oro-chiaro: #dfbe86;
+  --carta: #f8f3ea;
+  --carta-scura: #efe6d8;
+  --cognac: #8a5a3c;
+  --linea: rgba(36, 25, 20, 0.12);
+}
+p{
+font-family: 'Cormorant Garamond', Georgia, serif;
+font-size: 17px;
+line-height: 1.6;
+color: var(--tenue);
+}
+
+#introduzione {
+font-size: 19px;
+color: var(--scuro);
+}
+*{ /* per annullare quelli di default*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*includendo il padding (spazio interno) e il border (bordo) dentro la larghezza dichiarata.*/
+}
+
+
+
+a{
+    text-decoration: none; /* Opzionale: toglie la sottolineatura del link */
+    width: 100%;
+}
+ul{
+    padding-inline-start: 0px;
+}
 .testata {
-    box-sizing: border-box;
     position: fixed;
     top: 0;
     left: 0;
@@ -17,10 +52,10 @@
     align-items: center;            /* 2. Centra in verticale */
     justify-content: space-between; /* 3. Spinge i figli agli estremi (sx e dx) */
     gap: 32px;
-    padding: 0 95px;
+    padding: 0 80px;
     padding-bottom: 10px;
     border-bottom: 1px solid blue;
-    background-color: rgba(248, 243, 234, 0.90); /* 0.97 è il grado di opacità*/
+    background-color: rgba(237, 225, 202, 0.9); /* 0.97 è il grado di opacità*/
 }
 .testata *{
     display: flex;
@@ -32,7 +67,8 @@
     display: block;
 }
 .principi>ul{
-    padding: 24px 0px;
+    padding-block: 24px 0px;
+    margin-top: 40px;
     border-top: 1px solid blue;
     display: grid; 
     grid-template-columns: 1fr 1fr 1fr;
@@ -43,3 +79,20 @@
     padding-right: 60px
     */
 }
+
+.qfoto >li{
+    display: list-item;
+}
+.qfoto >li * {
+  display: block;
+  width: 100%;
+  height: auto; /* Oppure un'altezza fissa con object-fit: cover; */
+}
+li>*>img{
+    border-radius: 18px;
+}
+img {
+display: block;
+width: 100%;
+}
+

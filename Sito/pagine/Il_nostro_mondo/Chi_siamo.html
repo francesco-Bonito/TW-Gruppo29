@@ -3,74 +3,112 @@
 <head>
     <meta charset='UTF-8'>
     <title>Il nostro mondo</title>
+   
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Italiana&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    
 </head>
-<body style="display: block; padding-top: 80px; background-color: rgb(248, 243, 234)">
-    <header class="testata">
-        <a href="../../index.html" style="font-family:  Georgia, serif; flex-direction: column; align-items:start;">BONITO CARMINE<span>Tappezzeria artigianale</span></a>
-        <nav>
-            <ul style="list-style: none;"> <!-- rimuovere i simboli grafici degli elenchi !-->
-                <li style="box-sizing: border-box; display: list-item;"><a href="../../index.html"><button>Home</button></a></li>
-                <li><a href="../pagine/Il_nostro_mondo/Chi_siamo.html"><button>Chi siamo</button></a>
-                    <ul class="tendina" style="list-style: none; display: none">
-                        <li>
-                            <a href="servizi.html" style="">Servizi</a>
-                            <ul class="sotto-tendina" style="">
-                                <li><a href="servizi.html#tendaggi">Tendaggi</a></li>
-                                <li><a href="servizi.html#tappezzeria">Tappezzeria</a></li>
-                                <li><a href="servizi.html#divani">Divani e poltrone</a></li>
-                                <li><a href="servizi.html#auto">Interni auto</a></li>
-                                <li><a href="servizi.html#materiali">Materiali e consulenza</a></li>
-                            </ul>
-                        </li>
-                    </ul>
-                </li>
-                <li><a href="../pagine/Catalogo.html"><button>Catalogo</button></a></li>
-                <li><a href="../pagine/Galleria.html"><button>Galleria</button></a></li>
-            </ul>
-        </nav>
-        <a href="../pagine/Accedi_Registrati.html"><button>Accedi / Registrati</button></a>
-        
-    </header>
-
-    <main style="display: block; width: 100%;">
-        <div style="text-align: center;padding: 40px 8% 0; display: block; box-sizing: border-box;border-bottom: 1px solid blue;" id="beginning">
-            <img src="img/soggiorno.jpg" alt="Foto inizio pagina">
-            <div>
-                <p>LA NOSTRA STORIA</p>
-                <h1>Tessuti di pregio, <em>lavorati su misura.</em></h1>
-                <p>Bonito Carmine è una tappezzeria artigiana di Avellino. Nel nostro laboratorio 
-                    tradizione e innovazione lavorano insieme: scegliamo tessuti di pregio e li trasformiamo in tende, 
-                    rivestimenti e imbottiti pensati per armonizzarsi con la tua casa o con i tuoi spazi di lavoro.
-                </p>
-                <p>Ci occupiamo di tappezzeria, di tendaggi per interni ed esterni, di divani e poltrone su misura e
-                    del restauro di divani e sedili auto, con coperture in tessuto e in pelle. 
-                    Ogni lavoro nasce dall'ascolto: tu ci racconti il tuo stile, noi gli diamo forma.
-                </p>
-                
-            </div >
-            <div class="principi" >
-                <ul>
-                    <li > 
-                        <span>I</span>
-                        <strong>SU MISURA</strong>
-                        Ogni pezzo è pensato per il suo ambiente.   
-                    </li>
-
-                    <li>
-                        <span>II</span>
-                        <strong>tessuti di pregio</strong>
-                        Velluti, lini, bouclé, sete e pelli.
-                    </li>
-                    <li>
-                        <span>III</span>
-                        <strong>Made in italy</strong>
-                        Design e lavorazione artigianale italiana.
+<body style="padding-top: 80px; background-color: rgb(248, 243, 234)">
+    
+    <header class="testata" style="grid-template-columns: 1fr 1fr 1fr; display: grid;">
+    <a href="../../index.html" style="font-family: Georgia, serif; display: flex; flex-direction: column; align-items: start;">BONITO CARMINE<span>Tappezzeria artigianale</span></a>
+    <nav style="width: 100%;">
+        <ul style="list-style: none; display: flex; align-items: center; column-gap: 15px; width: 100%; justify-content: center;"> 
+            <li style="box-sizing: border-box; position: relative;"><a href="../../index.html" ><button>Home</button></a></li>
+            <li style="position: relative;"><a href="../pagine/Il_nostro_mondo/Chi_siamo.html"><button>Chi siamo</button></a>
+                <ul class="tendina" style="list-style: none; display: none; position: absolute; top: 100%; left: 0;">
+                    <li style="position: relative;">
+                        <a href="servizi.html">Servizi</a>
+                        <ul class="sotto-tendina" style="list-style: none; display: none; position: absolute; top: 0; left: 100%;">
+                            <li><a href="servizi.html#tendaggi">Tendaggi</a></li>
+                            <li><a href="servizi.html#tappezzeria">Tappezzeria</a></li>
+                            <li><a href="servizi.html#divani">Divani e poltrone</a></li>
+                            <li><a href="servizi.html#auto">Interni auto</a></li>
+                            <li><a href="servizi.html#materiali">Materiali e consulenza</a></li>
+                        </ul>
                     </li>
                 </ul>
+            </li>
+            <li style="position: relative;"><a href="../pagine/Catalogo.html"><button>Catalogo</button></a></li>
+            <li style="position: relative;"><a href="../pagine/Galleria.html"><button>Galleria</button></a></li>
+        </ul>
+    </nav>
+    <a href="../pagine/Accedi_Registrati.html" style="justify-self: end; width: auto; "><button>Accedi / Registrati</button></a>
+</header> 
+    <main style="display: block; width: 100%;">
+        <div style="text-align: center;padding: 0 80px; padding-top: 40px; display: block; box-sizing: border-box;border-bottom: 1px solid blue;" id="beginning">
+            <img src="img/soggiorno.jpg" alt="Foto inizio pagina" >
+            <div style="padding: 50px 0 64px;; margin: 0 45px;">
+                <div>
+                    <p>LA NOSTRA STORIA</p>
+                    <h1>Tessuti di pregio, <em>lavorati su misura.</em></h1>
+                    <p id="introduzione">Bonito Carmine è una tappezzeria artigiana di Avellino. Nel nostro laboratorio 
+                        tradizione e innovazione lavorano insieme: scegliamo tessuti di pregio e li trasformiamo in tende, 
+                        rivestimenti e imbottiti pensati per armonizzarsi con la tua casa o con i tuoi spazi di lavoro.
+                    </p>
+                    <p style=" padding-top: 14px;">Ci occupiamo di tappezzeria, di tendaggi per interni ed esterni, di divani e poltrone su misura e
+                        del restauro di divani e sedili auto, con coperture in tessuto e in pelle. 
+                        Ogni lavoro nasce dall'ascolto: tu ci racconti il tuo stile, noi gli diamo forma.
+                    </p>
+                    
+                </div >
+                <div class="principi" >
+                    <ul>
+                        <li > 
+                            <span>I</span>
+                            <strong>SU MISURA</strong>
+                            Ogni pezzo è pensato per il suo ambiente.   
+                        </li>
+
+                        <li>
+                            <span>II</span>
+                            <strong>tessuti di pregio</strong>
+                            Velluti, lini, bouclé, sete e pelli.
+                        </li>
+                        <li>
+                            <span>III</span>
+                            <strong>Made in italy</strong>
+                            Design e lavorazione artigianale italiana.
+                        </li>
+                    </ul>
+                </div>
             </div>
         </div>
+        <div style="padding: 96px 90px;">
+             <p style=" padding-bottom: 14px;">LE NOSTRE LAVORAZIONI</p>
+            <h2 style="padding-bottom: 36px;">Cosa facciamo</h2>
+             <ul style="display: grid;  grid-template-columns: 1fr 1fr; list-style: none; column-gap: 28px; row-gap: 44px;" class="qfoto">
+                <li>
+                    <a href="">
+                    <img src="img/tappezzeria.jpg" alt="Divano capitonné" >
+                    <h3>Tappezzeria</h3>
+                    <p>Poltrone, sedie, testate letto e pannelli rivestiti con tessuti di pregio.</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                    <img src="img/tendaggi.jpg" alt="Salotto classico con tendaggi">
+                    <h3>Tendaggi</h3>
+                    <p>Tende per interni ed esterni, bastoni e binari, anche per eventi e palchi.</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                    <img src="img/restauro-divani.jpg" alt="Bonito Carmine">
+                    <h3>Restauro divani</h3>
+                    <p>Il divano di casa torna come nuovo, con una copertura in tessuto o in pelle.</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                    <img src="img/rivestimenti.jpg" alt="Rivestimento in pelle">
+                    <h3>Rivestimenti</h3>
+                    <p>Pelle e tessuto per divani, poltrone e sedili d'auto, con cuciture decorative.</p>
+                    </a>
+                </li>
+                </ul>
+        </div>
     </main>
-    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+   
 </body>
 </html>
